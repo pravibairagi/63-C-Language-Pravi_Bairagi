@@ -8,7 +8,7 @@ int main() {
 
     if (n < 0) {
         printf("%d is not a palindrome.\n", n);
-        return 0;
+       
     }
 
     int original = n;
